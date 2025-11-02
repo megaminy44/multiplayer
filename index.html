@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Multiplayer Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Secure Multiplayer Game</h1>
+            <div class="controls">
+                <input type="text" id="playerName" placeholder="Enter your name" maxlength="20">
+                <button id="changeName">Change Name</button>
+            </div>
+        </header>
+        
+        <div class="game-container">
+            <div class="sidebar">
+                <h3>Leaderboard</h3>
+                <div id="leaderboard"></div>
+            </div>
+            
+            <div class="game-area">
+                <canvas id="gameCanvas" width="800" height="600"></canvas>
+                <div id="instructions">
+                    <p>Use WASD or Arrow Keys to move</p>
+                    <p>Collect colored circles to earn points!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
